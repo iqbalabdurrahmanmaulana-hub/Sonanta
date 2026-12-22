@@ -50,6 +50,10 @@ target_link_libraries(sonanta PRIVATE raylib)
 if(MSVC)
     set_property(TARGET sonanta PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded")
     target_compile_options(sonanta PRIVATE /O1 /utf-8 /W3)
+    # WIN32 subsystem (no console window) with a plain main(): MSVC
+    # otherwise looks for WinMain and the link fails with LNK2019.
+    # MinGW accepts main() as-is, which is why local builds passed.
+    target_link_options(sonanta PRIVATE /ENTRY:mainCRTStartup)
 else()
     target_compile_options(sonanta PRIVATE -Os -ffunction-sections -fdata-sections)
     if(WIN32)
