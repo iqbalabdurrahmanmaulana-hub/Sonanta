@@ -1,0 +1,9 @@
+Sonanta is built with these open-source components:
+
+- raylib 6.2 (fetched at build time, not vendored) - zlib/libpng licence.
+  https://www.raylib.com - audio streaming inside raylib is miniaudio
+  by David Reid (MIT No Attribution / public domain).
+- tinyfiledialogs 3.22 (third_party/tinyfiledialogs.c/.h) - zlib licence,
+  copyright Guillaume Vareille. http://tinyfiledialogs.sourceforge.net
+- Liberation Sans, subset and embedded in src/font_data.h - SIL Open Font
+  License 1.1, see third_party/LiberationSans-LICENSE.txt.
