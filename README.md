@@ -150,7 +150,7 @@ makensis -NOCD /DEXE_PATH=build/Release/sonanta.exe /DOUTFILE=build/Sonanta-Setu
 
 ## Design
 
-Flat colours only, no gradients. **Hitam × Tulang** (black × bone):
+Flat colours only, no gradients. **Black × Bone**:
 black `#0A0A0A` background, charcoal `#141414`/`#1E1E1E` panels, and
 bone `#EDE6DA` for text, the play button, the seek bar, and the active
 playlist tab and song. Nothing else gets colour — your album covers
