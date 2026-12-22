@@ -161,4 +161,3 @@ provide it.
 MIT — see [LICENSE](LICENSE). Bundled/fetched components are credited in
 [NOTICE](NOTICE).
 
-*Sonanta by DCY.*
