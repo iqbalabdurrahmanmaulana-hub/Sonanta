@@ -1,6 +1,11 @@
 cmake_minimum_required(VERSION 3.20)
 project(sonanta VERSION 1.0.0 LANGUAGES C CXX)
 
+# Static MSVC runtime for every target, raylib included. If only the
+# executable is /MT while raylib stays /MD, raylib's objects reference
+# __imp_* CRT symbols the static runtime does not provide (LNK2019).
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded")
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 if(NOT CMAKE_BUILD_TYPE)
