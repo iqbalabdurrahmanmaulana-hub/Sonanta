@@ -121,7 +121,8 @@ Grab your platform's file from the [Releases](../../releases) page:
   unknown publisher on first run: **More info → Run anyway** if you
   trust the source, or build it yourself below. Uninstalling keeps
   your settings (`%APPDATA%\Sonanta`) unless you tell it not to.
-- **Linux:** `sonanta` — `chmod +x sonanta && ./sonanta`. Needs X11 and
+- **Linux:** `sonanta-linux` — `chmod +x sonanta-linux && ./sonanta-linux`.
+  Needs X11 and
   OpenGL 3.3, present on any normal desktop.
 
 ## Build from source
